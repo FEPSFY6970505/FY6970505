@@ -197,6 +197,45 @@
       margin-top: 0;
     }
 
+    .image-with-section {
+      display: grid;
+      grid-template-columns: 65fr 35fr;
+      gap: 25px;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .article-figure {
+      margin: 0;
+      text-align: center;
+      min-width: 0;
+
+    }
+
+    .article-figure img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .article-figure figcaption {
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: #64748b;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .image-with-section {
+        grid-template-columns: 1fr;
+      }
+
+      .article-figure {
+        max-width: 450px;
+        margin: 15px auto;
+      }
+    }
+
     button {
       background: var(--blue);
       color: white;
@@ -269,14 +308,14 @@
 
         <p>
           Mobile devices become more smarter and more powerful,
-          over the years, yet battery life remains one of the 
+          over the years, yet battery life remains one of the
           biggest limitations for everyday users.
           As our dependance on these devices for enetertainment and
           communication grows, so does the need for more efficient,
           durable and safer batteries.
           This article explores how solid-state and
-          semi-solid-state batteries, as emeging alternatives, 
-          could overcome some of the limitations of conventional 
+          semi-solid-state batteries, as emeging alternatives,
+          could overcome some of the limitations of conventional
           lithium-ion technology, particularly in energy storage, safety
           and lifespan. However, their success ultimately dpeends on whether
           these improvements can be delivered reliably and affordably.
@@ -310,68 +349,105 @@
 
         <h3>2.1 Moving Towards Solid-State Technology</h3>
 
-        <p>
-          Lithium-ion batteries are widely used because their
-          manufacturing processes are established and relatively
-          economical. Fully solid-state batteries require new
-          materials, precise manufacturing and reliable contact
-          between components making large-scale production extremely
-          difficult
-          <a class="citation" href="#ref-janek">
-            (Janek and Zeier, 2023)
-          </a>.
-        </p>
+        <div class="image-with-section">
+          <div class="section-text">
 
-        <p>
-          Semi-solid designs could offer a more practical
-          alternative. By retaining someliquid or gel-like material,
-          they may reduce issues associated with fully solid electrolytes,
-          such as gaps between thr materials inside the battery.
-        </p>
+            <p>
+              Lithium-ion batteries are widely used because their
+              manufacturing processes are established and relatively
+              economical. Fully solid-state batteries require new
+              materials, precise manufacturing and reliable contact
+              between components making large-scale production extremely
+              difficult
+              <a class="citation" href="#ref-janek">
+                (Janek and Zeier, 2023)
+              </a>.
+            </p>
 
-        <p>
-          Despite differences in design and performance, manufacturers
-          may adopt semmi-solid batteries as a transitional technology while 
-          fully solid-state batteries continue to be developed.
-        </p>
+            <p>
+              Semi-solid designs could offer a more practical
+              alternative. By retaining someliquid or gel-like material,
+              they may reduce issues associated with fully solid electrolytes,
+              such as gaps between thr materials inside the battery.
+            </p>
+
+            <p>
+              Despite differences in design and performance, manufacturers
+              may adopt semmi-solid batteries as a transitional technology while
+              fully solid-state batteries continue to be developed.
+            </p>
+
+
+          </div>
+
+          <figure class="article-figure">
+            <img src="solid-state vs lithium.png" alt="Comparison of lithium-ion and solid-state battery designs"
+              loading="lazy">
+
+            <figcaption>
+              <strong>Figure 1:</strong>
+              Comparison of lithium-ion and solid-state battery design.
+              This shows the structure and compostion of each battery.
+              (<a href="#ref-janek">Janek and Zeier, 2023, Fig. 1</a>).
+            </figcaption>
+          </figure>
+        </div>
 
 
         <h3>2.2 Safety and Thermal Runaway</h3>
 
-        <p>
-          Safety is one of the main reasons researchers are interested in
-          solid-state batteries. In conventional lithium-ion cells,
-          damage, overheating or overcharging can trigger thermal
-          runaway: a chain reaction where heat is generated fasterthan
-          it can escape. So, a flammabale liquid electrolyte can intensify
-          this fire risk.
-        </p>
+        <div class="image-with-section">
+          <div class="section-text">
+            <p>
+              Safety is one of the main reasons researchers are interested in
+              solid-state batteries. In conventional lithium-ion cells,
+              damage, overheating or overcharging can trigger thermal
+              runaway: a chain reaction where heat is generated fasterthan
+              it can escape. So, a flammabale liquid electrolyte can intensify
+              this fire risk.
+            </p>
 
-        <p>
-          Despite replacing the liquids with suitable solid-state electrolytes,
-          which can significantly reduce fire risks
-          <a class="citation" href="#ref-faraday">
-            (Faraday Institution, 2020)
-          </a>,
-          solid-state batteries aren't automatically
-          fireproof. Challenges like lithium dendrites - tiny,
-          needle-like metal deposits- can still form
-          and cause internal short circuits
-          <a class="citation" href="#ref-liu">
-            (Liu et al., 2025)
-          </a>.
-          Preventing their formation remains essential for safer
-          battery developments.
-        </p>
+            <p>
+              Despite replacing the liquids with suitable solid-state electrolytes,
+              which can significantly reduce fire risks
+              <a class="citation" href="#ref-faraday">
+                (Faraday Institution, 2020)
+              </a>,
+              solid-state batteries aren't automatically
+              fireproof. Challenges like lithium dendrites - tiny,
+              needle-like metal deposits- can still form
+              and cause internal short circuits
+              <a class="citation" href="#ref-liu">
+                (Liu et al., 2025)
+              </a>.
+              Preventing their formation remains essential for safer
+              battery developments.
+            </p>
+
+
+          </div>
+          <figure class="article-figure">
+            <img src="lithium-dendrites.png" alt="Illustration of lithium dendrites forming inside a battery"
+              loading="lazy">
+
+            <figcaption>
+              <strong>Figure 2:</strong>
+              Lithium dendrites formation within a solid electrolyte
+              (<a href="#ref-liu">Liu et al., 2025, Fig. 4d</a>).
+            </figcaption>
+          </figure>
+        </div>
+
+
 
         <h3>2.3 Energy Density and Everyday Performance</h3>
 
         <p>
-          Energy density describes the energy stored per unit of a 
+          Energy density describes the energy stored per unit of a
           battery mass or volume.A higher energy density matters especially
           in portable devices, where space is limited.
           Some solid-state designs could use lithium-metal anodes
-          which could store more energy than coventional graphite 
+          which could store more energy than coventional graphite
           based cells
           <a class="citation" href="#ref-faraday">
             (Faraday Institution, 2020)
@@ -380,10 +456,10 @@
 
         <p>
           Now imagine two laptops with batteries of identical size and weight.
-          The one storing more usable energy could last longer between 
-          charges, without becoming heavier. Alternatively, a manufacturer 
+          The one storing more usable energy could last longer between
+          charges, without becoming heavier. Alternatively, a manufacturer
           could make a smartphone thinner while keeping a similar battery life.
-          This would benefit everyday students & professionals who rely on their devices 
+          This would benefit everyday students & professionals who rely on their devices
           throughout the day without requiring regualr access to a charger.
         </p>
 
@@ -447,14 +523,14 @@
         </div>
 
         <p>
-          However, these are possibilities, not promises. 
+          However, these are possibilities, not promises.
           A longer battery life depends not only on how much energy
-          a battery can store, but also on how efficiently the 
+          a battery can store, but also on how efficiently the
           screen, processor and software use that energy.
         </p>
-        
+
         <p>
-          Beyond extending battery life, solid-state technology 
+          Beyond extending battery life, solid-state technology
           could potentially also reduce charging times, but depends
           on factors such as ion movement , resistance, temperature
           and the design of the charging system
@@ -474,7 +550,7 @@
         </p>
 
         <p>
-          Beyond battery lifespan, extracting raw materials such 
+          Beyond battery lifespan, extracting raw materials such
           as lithium, cobalt and nickel contributes to resource
           depletion and environmental pollution
           <a class="citation" href="#ref-reddy">
@@ -484,13 +560,13 @@
           <a class="citation" href="#ref-vandeen">
             van de Ven et al. (2024)
           </a> found that varying battery chemistries complicate
-          chemical leaching- a process used to recover valuable 
+          chemical leaching- a process used to recover valuable
           materials from discarded batteries.
         </p>
 
         <p>
           Therefore, extending battery lifespan alongside improving
-          recycling methods could reduce electronic waste and 
+          recycling methods could reduce electronic waste and
           dependence on newly extracted raw materials.
         </p>
 
@@ -508,7 +584,7 @@
 
         <p>
           Manufacturers must demonstrate consistent safety,
-          durability and reasonable costs across millions of 
+          durability and reasonable costs across millions of
           cells during the larger-scale production. Moreover,
           battery management systems must also monitor voltage,
           temperature and charging.
@@ -516,7 +592,7 @@
 
         <p>
           Therefore, as research continues to advance, the next major
-          step is replicating successful laboratory results on a much 
+          step is replicating successful laboratory results on a much
           larger scale without compromising battery safety/durability/affordability.
           Achieveing this could bring solid-state technology closer
           to becoming a practical alternative for everyday mobile devices.
@@ -534,13 +610,13 @@
         </p>
 
         <p>
-          However, the transition depends on how manufacturers overcome 
+          However, the transition depends on how manufacturers overcome
           technical difficulties like production costs, environmental
-          concerns and uncertain long-term durability. Semi-solid 
+          concerns and uncertain long-term durability. Semi-solid
           batteries could bridge the gap between lithium-ion
-          batteries and fully solid-state technology. 
+          batteries and fully solid-state technology.
           Ultimately, the success oif future batteries will depend not
-          simply on how much energy they can store, but whether these 
+          simply on how much energy they can store, but whether these
           improvements can make everyday devices more reliable,
           sustainable and meet at a price that is affordable.
         </p>
@@ -616,7 +692,7 @@
               https://doi.org/10.1038/s41598-024-67507-7
             </a>.
           </li>
-          
+
 
         </ol>
       </section>
