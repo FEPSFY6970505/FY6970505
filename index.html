@@ -755,16 +755,23 @@
   <script>
     'use strict';
 
-    // Word count includes headings, table and references
-    const article = document.getElementById('article-content');
+    function displayWordCount() {
+      const text = document.getElementById(sectionId).innerText;
+      const wordArray = text.trim().split(/\s+/);
+      const wordCount = wordArray.length;
+      return wordCount;
+    }
 
-    const words = (article.innerText || article.textContent)
-      .trim()
-      .match(/\S+/g) || [];
+    function displayTotalWordCount() {
+      const IntroductionCount = displayWordCount('introduction');
+      const AnalysisCount = displayWordCount('analysis');
+      const ConclusionCount = displayWordCount('conclusion');
+      const totalCount = IntroductionCount + AnalysisCount + ConclusionCount;
+      document.getElementById('totalWordCount').textContent =
+        'Total word count: ' + totalCount;
 
-    document.getElementById('totalWordCount').textContent =
-      `Article word count (including headings, table and references): ${words.length}`;
-
+    }
+    window.onload = displayTotalWordCount;
 
     // Colour-changing button
     document.getElementById('colorButton')
