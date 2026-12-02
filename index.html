@@ -755,7 +755,7 @@
   <script>
     'use strict';
 
-    function displayWordCount() {
+    function displayWordCount(sectionId) {
       const text = document.getElementById(sectionId).innerText;
       const wordArray = text.trim().split(/\s+/);
       const wordCount = wordArray.length;
@@ -766,12 +766,14 @@
       const IntroductionCount = displayWordCount('introduction');
       const AnalysisCount = displayWordCount('analysis');
       const ConclusionCount = displayWordCount('conclusion');
+      
       const totalCount = IntroductionCount + AnalysisCount + ConclusionCount;
       document.getElementById('totalWordCount').textContent =
         'Total word count: ' + totalCount;
 
     }
-    displayTotalWordCount;
+    displayTotalWordCount();
+    
 
     // Colour-changing button
     document.getElementById('colorButton')
