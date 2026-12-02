@@ -756,14 +756,13 @@
     'use strict';
 
     // Word count includes headings, table and references
-    const article = document.getElementById('article-content');
-
-    const words = (article.innerText || article.textContent)
+    const words = [...document.querySelectorAll('#introduction, #analysis, #conclusion')]
+      .map(s => s.innerText)
       .trim()
       .match(/\S+/g) || [];
 
     document.getElementById('totalWordCount').textContent =
-      `Article word count (including headings, table and references): ${words.length}`;
+      `Article word count: ${words.length}`;
 
 
     // Colour-changing button
