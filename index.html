@@ -187,18 +187,6 @@
       font-size: .88rem;
     }
 
-    .tools {
-      margin-top: 22px;
-      padding: 16px;
-      background: #f7fafc;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
-
-    .tools h2 {
-      margin-top: 0;
-    }
-
     .image-with-section {
       display: grid;
       grid-template-columns: 65fr 35fr;
@@ -246,13 +234,6 @@
       border-radius: 5px;
       cursor: pointer;
       margin: 5px 5px 5px 0;
-    }
-
-    .tools input {
-      max-width: 100%;
-      padding: 8px;
-      border: 1px solid #b5c3ce;
-      border-radius: 4px;
     }
 
     @media (max-width: 650px) {
@@ -770,29 +751,6 @@
       <p><a href="#top">Back to top</a></p>
     </footer>
 
-    <section class="tools" aria-label="Interactive JavaScript exercises">
-      <h2>Interactive JavaScript</h2>
-
-      <button type="button" id="colorButton">
-        Click to change colour
-      </button>
-
-      <div>
-        <input id="inputField" type="text" placeholder="Type something...">
-
-        <button type="button" id="displayButton">
-          Display input
-        </button>
-
-        <span id="inputResult" aria-live="polite"></span>
-      </div>
-
-      <button type="button" id="generateButton">
-        Generate random number
-      </button>
-
-      <span id="randomNumber" aria-live="polite"></span>
-    </section>
 
   </main>
 
@@ -818,36 +776,7 @@
     }
     displayTotalWordCount();
 
-
-    // Colour-changing button
-    document.getElementById('colorButton')
-      .addEventListener('click', e => {
-        const randomColor = '#' +
-          Math.floor(Math.random() * 16777215)
-            .toString(16)
-            .padStart(6, '0');
-
-        e.currentTarget.style.backgroundColor = randomColor;
-      });
-
-
-    // Display input
-    document.getElementById('displayButton')
-      .addEventListener('click', () => {
-        document.getElementById('inputResult').textContent =
-          document.getElementById('inputField').value;
-      });
-
-
-    // Generate random number
-    document.getElementById('generateButton')
-      .addEventListener('click', () => {
-        const randomNumber = Math.floor(Math.random() * 10) + 1;
-
-        document.getElementById('randomNumber').textContent =
-          'Random number: ' + randomNumber;
-      });
-
+// video time-stamps
     const video = document.getElementById("presentationVideo");
 
     document.querySelectorAll ('.slide-buttons button')
