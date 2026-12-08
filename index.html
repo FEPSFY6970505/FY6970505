@@ -7,6 +7,7 @@
   <title>The Future of Power Supplies for Mobile Devices</title>
 
   <style>
+    /* colours that are on the page */
     :root {
       --ink: #3a2f26;
       --blue: #8a5a35;
@@ -23,6 +24,7 @@
       scroll-behavior: smooth;
     }
 
+    /* page background, text colour and font */
     body {
       margin: 0;
       background: #3b2f27;
@@ -57,6 +59,7 @@
       margin: 20px 0 10px;
     }
 
+    /* section headings */
     h2 {
       font-size: 1.35rem;
       margin: 24px 0 9px;
@@ -69,6 +72,7 @@
       color: var(--blue);
     }
 
+    /* spacing between paragraphs*/
     p {
       margin: 0 0 13px;
     }
@@ -83,6 +87,7 @@
       font-size: .92rem;
     }
 
+    /*  table contents section */
     nav {
       background: var(--light);
       border: 1px solid var(--border);
@@ -113,6 +118,7 @@
       text-decoration: none;
     }
 
+    /* leaving space above sections when jumped to from table of contents */
     section {
       scroll-margin-top: 20px;
     }
@@ -123,6 +129,7 @@
       padding-top: 4px;
     }
 
+    /* underlining in-text citation links */
     .citation {
       text-decoration: underline;
       text-underline-offset: 2px;
@@ -140,6 +147,7 @@
       min-width: 550px;
     }
 
+    /* table cell spacing and borders */
     th,
     td {
       border: 1px solid var(--border);
@@ -153,7 +161,8 @@
       color: white;
     }
 
-    tbody tr:nth-child(even) {
+    /* shading each row but labels */
+    tbody tr {
       background: #f6efe6;
     }
 
@@ -165,11 +174,13 @@
       padding: 8px 0;
     }
 
+    /* references list */
     .references {
       padding-left: 22px;
       overflow-wrap: anywhere;
     }
 
+    /* spaces between the references */
     .references li {
       margin: 0 0 11px;
       scroll-margin-top: 20px;
@@ -187,6 +198,7 @@
       font-size: .88rem;
     }
 
+    /* text and images side by side */
     .image-with-section {
       display: grid;
       grid-template-columns: 65fr 35fr;
@@ -215,6 +227,8 @@
       margin-top: 10px;
     }
 
+    /* makes the page fit smaller screens, the 
+   grid-template-columns changes from one column to one */
     @media (max-width: 768px) {
       .image-with-section {
         grid-template-columns: 1fr;
@@ -256,6 +270,7 @@
       }
     }
 
+    /* video and timestamp buttons side by side */
     .video-layout {
       display: flex;
       justify-content: center;
@@ -263,6 +278,7 @@
       gap: 20px;
     }
 
+    /* video size */
     video {
       display: block;
       width: 60%;
@@ -271,6 +287,8 @@
       margin: 0;
     }
 
+    /* timestamp buttons position and 
+   .slide buttons button controls alignment - vertically down */
     .slide-buttons {
       display: flex;
       flex-direction: column;
@@ -331,7 +349,7 @@
           the engineering challenges of large-scale production, suggesting
           that semi-solid designs may act as a stepping stone while fully
           solid-state technology matures. Overall, solid-state batteries
-          show potential to replace lithium-ion batteries, but whether they 
+          show potential to replace lithium-ion batteries, but whether they
           reach our devices will depend on making them reliable and affordable.
         </p>
       </section>
@@ -375,7 +393,7 @@
               difficult
               <a class="citation" href="#ref-janek">
                 (Janek and Zeier, 2023)
-              </a>. Figure 1 shows how the structure of 
+              </a>. Figure 1 shows how the structure of
               each design differs.
             </p>
 
@@ -435,7 +453,7 @@
               and cause internal short circuits
               <a class="citation" href="#ref-liu">
                 (Liu et al., 2025)
-              </a>. Figure 2 illustrates how these dendrites grow 
+              </a>. Figure 2 illustrates how these dendrites grow
               through the electrolyte.
               Preventing their formation remains essential for safer
               battery development.
@@ -604,8 +622,8 @@
 
         <p>
           The real test for manufacturers is therefore mass production.
-          A design that works in a lab must behave the same way across 
-          millions of cells, alongside battery management systems that 
+          A design that works in a lab must behave the same way across
+          millions of cells, alongside battery management systems that
           monitor voltage, temperature and charging.
           If this can be achieved, solid-state technology could become
           a practical alternative for everyday mobile devices in the future.
@@ -665,7 +683,7 @@
             <a href="https://faraday.ac.uk/wp-content/uploads/2020/04/Faraday-Insights-5_Updated.pdf" target="_blank"
               rel="noopener noreferrer">
               Faraday Insights 5 (PDF)
-            </a>. (Accessed: 5 November 2026)
+            </a>. (Accessed: 5 November 2026).
 
           </li>
 
@@ -677,7 +695,7 @@
             Available at:
             <a href="https://doi.org/10.1038/s41560-023-01208-9" target="_blank" rel="noopener noreferrer">
               https://doi.org/10.1038/s41560-023-01208-9
-            </a>. (Accessed: 28 October 2026)
+            </a>. (Accessed: 28 October 2026).
           </li>
 
           <li id="ref-liu">
@@ -688,7 +706,7 @@
             Available at:
             <a href="https://doi.org/10.1038/s41563-024-02094-6" target="_blank" rel="noopener noreferrer">
               https://doi.org/10.1038/s41563-024-02094-6
-            </a>. (Accessed: 28 October 2026)
+            </a>. (Accessed: 28 October 2026).
           </li>
 
           <li id="ref-raylase">
@@ -700,7 +718,7 @@
             <a href="https://www.raylase.de/_Resources/Persistent/f/6/0/1/f6013e491e9a5e6f61b2fcebb5b6d96b270a78e5/RAY-21-08-267-Case_Festkoerperbatterien_EN_V2.pdf"
               target="_blank" rel="noopener noreferrer">
               RAYLASE (2021) - original publication
-            </a>. (Accessed: 5 November 2026)
+            </a>. (Accessed: 5 November 2026).
           </li>
 
           <li id="ref-reddy">
@@ -711,7 +729,7 @@
             Available at:
             <a href="https://www.ijnrd.org/papers/IJNRD2511165.pdf" target="_blank" rel="noopener noreferrer">
               https://www.ijnrd.org/papers/IJNRD2511165.pdf
-            </a>. (Accessed: 5 November 2026)
+            </a>. (Accessed: 5 November 2026).
           </li>
 
           <li id="ref-vandeen">
@@ -722,7 +740,7 @@
             Available at:
             <a href="https://doi.org/10.1038/s41598-024-67507-7" target="_blank" rel="noopener noreferrer">
               https://doi.org/10.1038/s41598-024-67507-7
-            </a>. (Accessed: 5 November 2026)
+            </a>. (Accessed: 5 November 2026).
           </li>
 
         </ol>
