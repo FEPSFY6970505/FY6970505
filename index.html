@@ -71,7 +71,7 @@
       color: var(--accent);
     }
 
-    /* spacing between paragraphs*/
+    /* spacing between paragraphs */
     p {
       margin: 0 0 13px;
     }
@@ -86,8 +86,7 @@
       font-size: .92rem;
     }
 
-    /* table of contents , sapce above sections, shading
-    the body rows */
+    /* table of contents */
     nav {
       background: var(--light);
       border: 1px solid var(--border);
@@ -227,7 +226,7 @@
       margin-top: 10px;
     }
 
-    /* smaller screens : stacks text and image vertically in one column */
+    /* smaller screens: stacks text and image vertically in one column */
     @media (max-width: 768px) {
       .image-with-section {
         grid-template-columns: 1fr;
@@ -699,7 +698,7 @@
             Liu, H. <em>et al.</em> (2025)
             'Dendrite formation in solid-state batteries arising
             from lithium plating and electrolyte reduction',
-            <em>Nature Materials</em>, 24(4), pp. 581-588.
+            <em>Nature Materials</em>, 24(4), pp. 581–588.
             Available at:
             <a href="https://doi.org/10.1038/s41563-024-02094-6" target="_blank" rel="noopener noreferrer">
               https://doi.org/10.1038/s41563-024-02094-6
@@ -708,7 +707,7 @@
 
           <li id="ref-raylase">
             RAYLASE (2021)
-            'Structure of a lithium ion battery and a solid-state battery'
+            'Structure of a lithium ion battery and a solid-state battery',
             <em>Deflection units in solid-state battery manufacturing</em>
             p. 2.
             Available at:
@@ -722,7 +721,7 @@
             Reddy, M.S. (2025)
             'Environmental impact of battery production and disposal',
             <em>International Journal of Novel Research and Development</em>,
-            10(11), pp. b571-b577.
+            10(11), pp. b571–b577.
             Available at:
             <a href="https://www.ijnrd.org/papers/IJNRD2511165.pdf" target="_blank" rel="noopener noreferrer">
               https://www.ijnrd.org/papers/IJNRD2511165.pdf
@@ -784,7 +783,7 @@
     }
     displayTotalWordCount();
 
-    // video time-stamps
+    // video timestamps
     const video = document.getElementById("presentationVideo");
 
     document.querySelectorAll(".timestamps button").forEach(button => {
@@ -845,7 +844,7 @@
         output.textContent = "Last modified on GitHub: " + formattedTime;
 
         if (showAlert) {
-          alert("Last github modification time:\n\n" + "Last modified: " + formattedTime);
+          alert("Last GitHub modification time:\n\n" + "Last modified: " + formattedTime);
         }
 
       } catch (error) {
