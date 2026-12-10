@@ -288,13 +288,13 @@
 
     /* timestamp buttons position and 
    .slide buttons button controls their alignment - vertically down */
-    .slide-buttons {
+    .timestamps {
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
 
-    .slide-buttons button {
+    .timestamps button {
       margin: 0;
       text-align: left;
     }
@@ -657,7 +657,7 @@
         <h2>Solid-State Battery Presentation</h2>
         <div class="video-layout">
           <video id="presentationVideo" src="Solid-state-battery.mp4" controls></video>
-          <div class="slide-buttons">
+          <div class="timestamps">
             <b>Timestamps:</b>
             <button type="button" data-time="0">0:00 Introduction</button>
             <button type="button" data-time="15">0:15 Why evolve?</button>
@@ -788,7 +788,7 @@
     // video time-stamps
     const video = document.getElementById("presentationVideo");
 
-    document.querySelectorAll(".slide-buttons button").forEach(button => {
+    document.querySelectorAll(".timestamps button").forEach(button => {
       button.addEventListener("click", () => {
         video.currentTime = Number(button.dataset.time);
         video.play();
