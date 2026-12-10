@@ -10,7 +10,7 @@
     /* colours that are on the page */
     :root {
       --ink: #3a2f26;
-      --blue: #8a5a35;
+      --accent: #8a5a35;
       --light: #f0e7db;
       --border: #d7c6b4;
 
@@ -35,10 +35,9 @@
 
     .page {
       width: 80%;
-      margin: 0px auto;
+      margin: 0 auto;
       padding: 20px;
       font-size: 16px;
-      box-sizing: border-box;
       background: #fbf8f3;
       box-shadow: 0 3px 20px #18314a12;
       border-radius: 10px;
@@ -63,13 +62,13 @@
     h2 {
       font-size: 1.35rem;
       margin: 24px 0 9px;
-      color: var(--blue);
+      color: var(--accent);
     }
 
     h3 {
       font-size: 1.08rem;
       margin: 20px 0 7px;
-      color: var(--blue);
+      color: var(--accent);
     }
 
     /* spacing between paragraphs*/
@@ -87,7 +86,8 @@
       font-size: .92rem;
     }
 
-    /*  table contents section */
+    /*  table of contents , sapce above sections, shading
+    the body rows */
     nav {
       background: var(--light);
       border: 1px solid var(--border);
@@ -103,8 +103,8 @@
 
     nav ul {
       display: flex;
-      gap: 8px 20px;
       flex-wrap: wrap;
+      gap: 8px 20px;
       list-style: none;
       padding: 0;
       margin: 0;
@@ -142,9 +142,9 @@
 
     table {
       width: 100%;
+      min-width: 550px;
       border-collapse: collapse;
       font-size: .91rem;
-      min-width: 550px;
     }
 
     /* table cell spacing and borders */
@@ -157,7 +157,7 @@
     }
 
     thead {
-      background: var(--blue);
+      background: var(--accent);
       color: white;
     }
 
@@ -241,7 +241,7 @@
     }
 
     button {
-      background: var(--blue);
+      background: var(--accent);
       color: white;
       border: 0;
       padding: 8px 12px;
@@ -270,7 +270,7 @@
       }
     }
 
-    /* video and timestamp buttons side by side */
+    /* video and timestamp buttons appearing side by side */
     .video-layout {
       display: flex;
       justify-content: center;
@@ -284,11 +284,11 @@
       width: 60%;
       height: auto;
       border-radius: 6px;
-      margin: 0;
+      aspect-ratio: 16/9;
     }
 
     /* timestamp buttons position and 
-   .slide buttons button controls alignment - vertically down */
+   .slide buttons button controls their alignment - vertically down */
     .slide-buttons {
       display: flex;
       flex-direction: column;
@@ -324,7 +324,7 @@
         <li><a href="#introduction">Introduction</a></li>
         <li><a href="#analysis">Analysis and Discussion</a></li>
         <li><a href="#conclusion">Conclusion</a></li>
-        <li><a href="#Presentation">Presentation</a></li>
+        <li><a href="#presentation">Presentation</a></li>
         <li><a href="#references">References</a></li>
       </ul>
     </nav>
@@ -654,11 +654,10 @@
         </p>
       </section>
 
-      <section id="Presentation">
-        <h2> Solid-State Battery Presentation </h2>
+      <section id="presentation">
+        <h2>Solid-State Battery Presentation</h2>
         <div class="video-layout">
-          <video id="presentationVideo" src="Solid-state-battery.mp4" width="800" height="450" controls>
-          </video>
+          <video id="presentationVideo" src="Solid-state-battery.mp4" controls></video>
           <div class="slide-buttons">
             <b>Timestamps:</b>
             <button type="button" data-time="0">0:00 Introduction</button>
@@ -702,7 +701,7 @@
             Liu, H. <em>et al.</em> (2025)
             'Dendrite formation in solid-state batteries arising
             from lithium plating and electrolyte reduction',
-            <em>Nature Materials</em>, 24(4),pp. 581-588.
+            <em>Nature Materials</em>, 24(4), pp. 581-588.
             Available at:
             <a href="https://doi.org/10.1038/s41563-024-02094-6" target="_blank" rel="noopener noreferrer">
               https://doi.org/10.1038/s41563-024-02094-6
@@ -790,13 +789,12 @@
     // video time-stamps
     const video = document.getElementById("presentationVideo");
 
-    document.querySelectorAll('.slide-buttons button')
-      .forEach(button => {
-        button.addEventListener('click', () => {
-          video.currentTime = Number(button.dataset.time);
-          video.play();
-        });
+    document.querySelectorAll('.slide-buttons button').forEach(button => {
+      button.addEventListener('click', () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
       });
+    });
 
     // GitHub last modified time
 
@@ -846,19 +844,16 @@
           hour12: false
         });
 
-        output.textContent =
-          "Last modified on GitHub: " + formattedTime ;
+        output.textContent = "Last modified on GitHub: " + formattedTime;
 
         if (showAlert) {
           alert(
-            "Last github modification time:\n\n" +
-            "Last modified: " + formattedTime 
+            "Last github modification time:\n\n" + "Last modified: " + formattedTime
           );
         }
 
       } catch (error) {
-        output.textContent =
-          "Unable to retrieve the latest GitHub modification time.";
+        output.textContent = "Unable to retrieve the latest GitHub modification time.";
 
         if (showAlert) {
           alert("Verification failed: " + error.message);
